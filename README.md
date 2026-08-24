@@ -58,4 +58,6 @@ run_experiment(num_runs=10, num_nodes=1000)
 
 ## Tác giả
 
-20230496 - Trần Minh Quân
+20230496 - Trần Mạnh Quân
+20230182 - Trần Anh Quân
+  
